@@ -1,0 +1,26 @@
+# Development files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test files (if any)
+test-*.js
+*-test.js
+
+# Backup files
+*.bak
+*.backup
+
+# Node modules (if you add any later)
+node_modules/
+
+# Environment files
+.env
+.env.local

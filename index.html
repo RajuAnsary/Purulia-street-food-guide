@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Street Food Guide - Purulia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍛 Purulia Street Food Guide</h1>
+            <p>Discover authentic local street food recommendations</p>
+        </header>
+        
+        <main>
+            <form id="queryForm" class="query-form">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="queryInput" 
+                        placeholder="Try: 'Evening snacks in Santaldih' or 'Best street food in Purulia'"
+                        required
+                    >
+                    <button type="submit" id="submitBtn">Get Recommendations</button>
+                </div>
+            </form>
+            
+            <div id="output" class="output-section">
+                <p class="welcome-message">Enter a query above to get personalized street food recommendations!</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="query-processor.js"></script>
+    <script src="context-parser.js"></script>
+    <script src="recommendation-engine.js"></script>
+    <script src="response-formatter.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
